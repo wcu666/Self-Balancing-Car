@@ -52,7 +52,7 @@
             border-bottom: 3px solid #d9534f;
         }
 
-        /* 內容區塊隱藏與顯示的關鍵 */
+
         .tab-content {
             display: none;
             animation: fadeIn 0.4s ease-in-out;
@@ -74,7 +74,7 @@
             }
         }
 
-        /* 標題與內文區塊 */
+     
         header {
             text-align: center;
             margin-bottom: 50px;
@@ -113,7 +113,7 @@
             text-align: justify;
         }
 
-        /* 排版與圖片樣式 */
+
         .image-grid-2 {
             display: flex;
             justify-content: center;
@@ -125,18 +125,18 @@
         .image-grid-2 figure {
             margin: 0;
             width: 45%;
-            /* 調小數字（例如 40%）兩張圖就會一起變小 */
+       
             min-width: 260px;
         }
 
         .image-grid-2 img {
             width: 100%;
             height: 260px;
-            /* 兩張圖一樣高（想放大或縮小可以改這個數字） */
+          
             object-fit: contain;
-            /* 完整顯示不裁切 */
+      
             background-color: #f4f4f4;
-            /* 淺灰底色，讓留白更整齊 */
+         
             border-radius: 8px;
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
         }
@@ -185,7 +185,7 @@
             font-weight: 500;
         }
 
-        /* 卡片區塊 */
+    
         .info-card {
             background-color: #f8fafc;
             padding: 20px 25px;
@@ -199,7 +199,7 @@
             color: #2b6cb0;
         }
 
-        /* 表格樣式（零件清單 BOM） */
+       
         table {
             width: 100%;
             border-collapse: collapse;
@@ -224,7 +224,7 @@
             font-weight: bold;
         }
 
-        /* 下一頁按鈕 */
+    
         .next-btn-container {
             text-align: center;
             margin-top: 60px;
@@ -250,8 +250,6 @@
             box-shadow: 0 6px 15px rgba(217, 83, 79, 0.3);
         }
 
-        /* 版權宣告區塊 */
-        /* 版權宣告區塊 */
         footer {
             padding: 35px 20px 20px 20px;
             margin-top: 50px;
@@ -288,7 +286,6 @@
             white-space: nowrap;
         }
 
-        /* RWD 手機與平板設定 */
         @media (max-width: 1025px),
         (hover: none) and (pointer: coarse) {
             body {
@@ -318,7 +315,7 @@
                 display: flex;
                 gap: 10px;
                 flex-wrap: nowrap;
-                /* 電腦版強制排成同一排 */
+                
                 justify-content: center;
             }
 
@@ -327,7 +324,6 @@
                 color: #777;
                 font-weight: bold;
                 font-size: 0.85rem;
-                /* 讓 7 個頁籤塞進 900px 內 */
                 transition: color 0.3s;
                 padding-bottom: 5px;
                 white-space: nowrap;
@@ -358,7 +354,6 @@
 
 <body>
 
-    <!-- 頂部頁籤導覽列 -->
     <nav>
         <span id="tab-btn-1" class="active" onclick="switchTab(1)">1. 專題說明</span>
         <span id="tab-btn-2" onclick="switchTab(2)">2. PID 與前期實作</span>
